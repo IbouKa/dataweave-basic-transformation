@@ -1,0 +1,16 @@
+{
+  "Account": {
+    "Name": "Global Tech Solutions",
+    "Phone": "(555) 987-6543",
+    "Website": "www.globaltech.example.com",
+    "Industry": "Technology",
+    "NumberOfEmployees": 250,
+    "BillingAddress": {
+      "Street": "123 Innovation Way",
+      "City": "San Francisco",
+      "State": "CA",
+      "PostalCode": "94105",
+      "Country": "USA"
+    }
+  }
+}

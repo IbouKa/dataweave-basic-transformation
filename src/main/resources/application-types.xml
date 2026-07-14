@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<types:mule xmlns:types="http://www.mulesoft.org/schema/mule/types">
+  <types:catalog>
+    <types:type name="Account CSV" format="csv">
+      <types:shape format="weave" example="examples/Acount example.csv"><![CDATA[%dw 2.0
+
+type Account CSV = Array<{|  Name: String,   Phone: String,   Website: String,   Industry: String,   NumberOfEmployees: String,   "BillingAddress.Street": String,   "BillingAddress.City": String,   "BillingAddress.State": String,   "BillingAddress.PostalCode": String,   "BillingAddress.Country": String|}> {"header": "true",
+"quote": "\"",
+"separator": ",",
+"headerLineNumber": "0",
+"isQuotedString": "false"}
+
+]]></types:shape>
+      <types:properties>
+        <types:property name="quote" value="&quot;"/>
+        <types:property name="headerLineNumber" value="0"/>
+        <types:property name="header" value="true"/>
+        <types:property name="isQuotedString" value="false"/>
+        <types:property name="separator" value=","/>
+      </types:properties>
+    </types:type>
+    <types:type name="Account Json" format="json">
+      <types:shape format="weave" example="examples/Acount example.json"><![CDATA[%dw 2.0
+
+type Account Json = {|
+  Account: {|
+    Name: String, 
+    Phone: String, 
+    Website: String, 
+    Industry: String, 
+    NumberOfEmployees: Number {"typeId": "int"}, 
+    BillingAddress: {|
+      Street: String, 
+      City: String, 
+      State: String, 
+      PostalCode: String, 
+      Country: String
+    |}
+  |}
+|} {"example": "{\\\"Account\\\":{\\\"Name\\\":\\\"Global Tech Solutions\\\",\\\"Phone\\\":\\\"(555) 987-6543\\\",\\\"Website\\\":\\\"www.globaltech.example.com\\\",\\\"Industry\\\":\\\"Technology\\\",\\\"NumberOfEmployees\\\":250,\\\"BillingAddress\\\":{\\\"Street\\\":\\\"123 Innovation Way\\\",\\\"City\\\":\\\"San Francisco\\\",\\\"State\\\":\\\"CA\\\",\\\"PostalCode\\\":\\\"94105\\\",\\\"Country\\\":\\\"USA\\\"}}}"}
+
+]]></types:shape>
+    </types:type>
+    <types:type name="Account XML" format="xml">
+      <types:example format="xml" element="Account" location="examples/Account example.xml"/>
+    </types:type>
+  </types:catalog>
+  <types:enrichment select="#xdcppp">
+    <types:processor-declaration>
+      <types:input-event>
+        <types:message>
+          <types:payload type="Account XML"/>
+        </types:message>
+      </types:input-event>
+      <types:output-event>
+        <types:message>
+          <types:payload type="Account Json"/>
+        </types:message>
+      </types:output-event>
+    </types:processor-declaration>
+  </types:enrichment>
+  <types:enrichment select="#ozxqgx">
+    <types:processor-declaration>
+      <types:input-event>
+        <types:message>
+          <types:payload type="Account Json"/>
+        </types:message>
+      </types:input-event>
+      <types:output-event>
+        <types:message>
+          <types:payload type="Account CSV"/>
+        </types:message>
+      </types:output-event>
+    </types:processor-declaration>
+  </types:enrichment>
+  <types:enrichment select="#kntlvq">
+    <types:processor-declaration>
+      <types:input-event>
+        <types:message>
+          <types:payload type="Account Json"/>
+        </types:message>
+      </types:input-event>
+      <types:output-event>
+        <types:message>
+          <types:payload type="Account XML"/>
+        </types:message>
+      </types:output-event>
+    </types:processor-declaration>
+  </types:enrichment>
+</types:mule>

@@ -1,0 +1,299 @@
+{
+  "info": {
+    "_postman_id": "d9ae10f9-0d7a-4229-8a21-6f0faeee6d3a",
+    "name": "MuleSoft 4.X Complete Guide For Beginners",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "49333623",
+    "_collection_link": "https://go.postman.co/collection/49333623-d9ae10f9-0d7a-4229-8a21-6f0faeee6d3a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "mule-event-demo",
+      "item": [
+        {
+          "name": "payload-json",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Account\" : {\r\n                \"Name\": \"Global Tech Solutions\",\r\n                \"Phone\": \"(555) 987-6543\",\r\n                \"Website\": \"www.globaltech.example.com\",\r\n                \"Industry\": \"Technology\",\r\n                \"NumberOfEmployees\": 250,\r\n                \"BillingStreet\": \"123 Innovation Way\",\r\n                \"BillingCity\": \"San Francisco\",\r\n                \"BillingState\": \"CA\",\r\n                \"BillingPostalCode\": \"94105\",\r\n                \"BillingCountry\": \"USA\"\r\n                }\r\n\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8081/mule-message/payload-json",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "mule-message",
+                "payload-json"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "payload-xml",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<Account id=\"001XX000000123ABC\">\r\n    <Name>Global Tech Solutions</Name>\r\n    <Phone>(555) 987-6543</Phone>\r\n    <Website>www.globaltech.example.com</Website>\r\n    <Industry>Technology</Industry>\r\n    <NumberOfEmployees>250</NumberOfEmployees>\r\n    <BillingStreet>123 Innovation Way</BillingStreet>\r\n    <BillingCity>San Francisco</BillingCity>\r\n    <BillingState>CA</BillingState>\r\n    <BillingPostalCode>94105</BillingPostalCode>\r\n    <BillingCountry>USA</BillingCountry>\r\n</Account>",
+              "options": {
+                "raw": {
+                  "language": "xml"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8081/mule-message/payload-xml",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "mule-message",
+                "payload-xml"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "attributes",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Account\" : {\r\n                \"Name\": \"Global Tech Solutions\",\r\n                \"Phone\": \"(555) 987-6543\",\r\n                \"Website\": \"www.globaltech.example.com\",\r\n                \"Industry\": \"Technology\",\r\n                \"NumberOfEmployees\": 250,\r\n                \"BillingStreet\": \"123 Innovation Way\",\r\n                \"BillingCity\": \"San Francisco\",\r\n                \"BillingState\": \"CA\",\r\n                \"BillingPostalCode\": \"94105\",\r\n                \"BillingCountry\": \"USA\"\r\n                }\r\n\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8081/mule-message/attributes",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "mule-message",
+                "attributes"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "attributes-headers",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Account\" : {\r\n                \"Name\": \"Global Tech Solutions\",\r\n                \"Phone\": \"(555) 987-6543\",\r\n                \"Website\": \"www.globaltech.example.com\",\r\n                \"Industry\": \"Technology\",\r\n                \"NumberOfEmployees\": 250,\r\n                \"BillingStreet\": \"123 Innovation Way\",\r\n                \"BillingCity\": \"San Francisco\",\r\n                \"BillingState\": \"CA\",\r\n                \"BillingPostalCode\": \"94105\",\r\n                \"BillingCountry\": \"USA\"\r\n                }\r\n\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8081/mule-message/attributes-headers",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "mule-message",
+                "attributes-headers"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "attributes-query-params",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Account\" : {\r\n                \"Name\": \"Global Tech Solutions\",\r\n                \"Phone\": \"(555) 987-6543\",\r\n                \"Website\": \"www.globaltech.example.com\",\r\n                \"Industry\": \"Technology\",\r\n                \"NumberOfEmployees\": 250,\r\n                \"BillingStreet\": \"123 Innovation Way\",\r\n                \"BillingCity\": \"San Francisco\",\r\n                \"BillingState\": \"CA\",\r\n                \"BillingPostalCode\": \"94105\",\r\n                \"BillingCountry\": \"USA\"\r\n                }\r\n\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8081/mule-message/attributes-query-params?Name=Global Tech Solutions",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "mule-message",
+                "attributes-query-params"
+              ],
+              "query": [
+                {
+                  "key": "Name",
+                  "value": "Global Tech Solutions"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "attributes-uri-params",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Account\" : {\r\n                \"Name\": \"Global Tech Solutions\",\r\n                \"Phone\": \"(555) 987-6543\",\r\n                \"Website\": \"www.globaltech.example.com\",\r\n                \"Industry\": \"Technology\",\r\n                \"NumberOfEmployees\": 250,\r\n                \"BillingStreet\": \"123 Innovation Way\",\r\n                \"BillingCity\": \"San Francisco\",\r\n                \"BillingState\": \"CA\",\r\n                \"BillingPostalCode\": \"94105\",\r\n                \"BillingCountry\": \"USA\"\r\n                }\r\n\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8081/mule-message/attributes-uri-params/001XX000000123ABC",
+              "host": [
+                "localhost"
+              ],
+              "port": "8081",
+              "path": [
+                "mule-message",
+                "attributes-uri-params",
+                "001XX000000123ABC"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "variables",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "localhost:8085/mule-variables/vars",
+              "host": [
+                "localhost"
+              ],
+              "port": "8085",
+              "path": [
+                "mule-variables",
+                "vars"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "dataweave-basic-transformation",
+      "item": [
+        {
+          "name": "json-to-xml",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"Account\": {\r\n    \"Name\": \"Global Tech Solutions\",\r\n    \"Phone\": \"(555) 987-6543\",\r\n    \"Website\": \"www.globaltech.example.com\",\r\n    \"Industry\": \"Technology\",\r\n    \"NumberOfEmployees\": 250,\r\n    \"BillingAddress\": {\r\n      \"Street\": \"123 Innovation Way\",\r\n      \"City\": \"San Francisco\",\r\n      \"State\": \"CA\",\r\n      \"PostalCode\": \"94105\",\r\n      \"Country\": \"USA\"\r\n    }\r\n  }\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8086/dw-basic/json-to-xml",
+              "host": [
+                "localhost"
+              ],
+              "port": "8086",
+              "path": [
+                "dw-basic",
+                "json-to-xml"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "xml-to-json",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"Account\": {\r\n    \"Name\": \"Global Tech Solutions\",\r\n    \"Phone\": \"(555) 987-6543\",\r\n    \"Website\": \"www.globaltech.example.com\",\r\n    \"Industry\": \"Technology\",\r\n    \"NumberOfEmployees\": 250,\r\n    \"BillingAddress\": {\r\n      \"Street\": \"123 Innovation Way\",\r\n      \"City\": \"San Francisco\",\r\n      \"State\": \"CA\",\r\n      \"PostalCode\": \"94105\",\r\n      \"Country\": \"USA\"\r\n    }\r\n  }\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8086/dw-basic/json-to-xml",
+              "host": [
+                "localhost"
+              ],
+              "port": "8086",
+              "path": [
+                "dw-basic",
+                "json-to-xml"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "json-to-csv",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"Account\": {\r\n    \"Name\": \"Global Tech Solutions\",\r\n    \"Phone\": \"(555) 987-6543\",\r\n    \"Website\": \"www.globaltech.example.com\",\r\n    \"Industry\": \"Technology\",\r\n    \"NumberOfEmployees\": 250,\r\n    \"BillingAddress\": {\r\n      \"Street\": \"123 Innovation Way\",\r\n      \"City\": \"San Francisco\",\r\n      \"State\": \"CA\",\r\n      \"PostalCode\": \"94105\",\r\n      \"Country\": \"USA\"\r\n    }\r\n  }\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:8086/dw-basic/json-to-xml",
+              "host": [
+                "localhost"
+              ],
+              "port": "8086",
+              "path": [
+                "dw-basic",
+                "json-to-xml"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

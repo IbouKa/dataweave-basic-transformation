@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Account>
+    <Name>Global Tech Solutions</Name>
+    <Phone>(555) 987-6543</Phone>
+    <Website>www.globaltech.example.com</Website>
+    <Industry>Technology</Industry>
+    <NumberOfEmployees>250</NumberOfEmployees>
+    <BillingAddress>
+        <Street>123 Innovation Way</Street>
+        <City>San Francisco</City>
+        <State>CA</State>
+        <PostalCode>94105</PostalCode>
+        <Country>USA</Country>
+    </BillingAddress>
+</Account>
